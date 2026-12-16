@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>Happy Birthday, Ishu 💖</title>
+<meta name="claude:search" content="An animated romantic birthday surprise website told in scenes: a heart tree growing, a cake with a wish, balloons to pop with love quotes, Hindi poetry, polaroid photos, and a letter in an envelope, with soft background music. Rose and purple night-sky look, like a digital birthday card.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Playfair+Display:ital,wght@0,600;1,500&family=Poppins:wght@300;400;500&family=Tiro+Devanagari+Hindi&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars"></div>
+<button id="mbtn" aria-label="Music on/off">🎵</button>
+
+
+<section class="scene show" id="s-lock">
+  <div class="big">🔐</div>
+  <h2>Ek Secret Hai Tumhare Liye…</h2>
+  <p class="sub" id="lockhint"></p>
+  <div id="dots"></div>
+  <div id="pad"></div>
+  <p id="lockmsg"></p>
+</section>
+
+<section class="scene" id="s-intro">
+  <canvas id="tree"></canvas>
+  <div class="txt">
+    <p class="sub">It’s officially your day…</p>
+    <h1>Happy Birthday,<br><span class="nm"></span> 💖</h1>
+    <button class="btn late" data-go="cake">Tap to begin ✨</button>
+  </div>
+</section>
+
+<section class="scene" id="s-cake">
+  <h2>First things first 🎂</h2>
+  <div id="cake"><i class="flame"></i><i class="candle"></i><i class="tier t1"></i><i class="tier t2"></i></div>
+  <p class="sub" id="cakemsg">Candle par tap karo aur ek wish maango 🕯️</p>
+  <button class="btn hide" id="cakeNext" data-go="balloons">Next →</button>
+</section>
+
+<section class="scene" id="s-balloons">
+  <h2>Pop the balloons 🎈</h2>
+  <p class="sub">Har balloon mein dil ki ek baat chhupi hai</p>
+  <div id="balloons"></div>
+  <div id="cloudbox"><div class="cloud pop" id="cloud"><span id="cloudtxt">Balloon par tap karo 💫</span><i></i><i></i></div></div>
+  <button class="btn hide" id="balNext" data-go="poem1">Next →</button>
+</section>
+
+<section class="scene" id="s-poem1">
+  <h2>Tumhare Liye ✍️</h2>
+  <div class="pw" data-pic="poem1"></div>
+  <div class="card hi"><b>Teri Muskaan</b><br>चाँद भी शरमा जाए तेरी हँसी के आगे,<br>तारे भी फीके पड़ जाएँ तेरी सादगी के आगे।<br>तू जब पास हो तो वक़्त ठहर-सा जाता है,<br>और दिल बस तेरा नाम गुनगुनाता है।</div>
+  <button class="btn" data-go="poem2">Next →</button>
+</section>
+
+<section class="scene" id="s-poem2">
+  <h2>Janamdin Mubarak 🌸</h2>
+  <div class="pw" data-pic="poem2"></div>
+  <div class="card hi"><b>Janamdin Mubarak</b><br>आज फूलों ने खुशबू से तेरा नाम लिखा है,<br>हवाओं ने भी तेरे लिए पैग़ाम लिखा है।<br>खुदा करे हर दिन तुझे खुशियाँ यूँ ही मिलें,<br>तेरे हर सपने को आसमाँ का मक़ाम लिखा है।</div>
+  <button class="btn" data-go="photos">Next →</button>
+</section>
+
+<section class="scene" id="s-photos">
+  <h2>Yaadon Ki Gallery 📸</h2>
+  <p class="sub">Humari yaadon ki gallery 💖</p>
+  <div id="gallery"></div>
+  <button class="btn" data-go="env">Next →</button>
+</section>
+
+<section class="scene" id="s-env">
+  <h2>One last thing, <span class="nm"></span>…</h2>
+  <p class="sub" id="envsub">What’s inside? Envelope par tap karo 💌</p>
+  <div id="env"><i class="back"></i><i class="flap"></i><i class="seal">💛</i></div>
+  <div class="paper" id="letter" hidden></div>
+  <button class="btn hide" id="letNext" data-go="final">Last surprise 🎉</button>
+</section>
+
+<section class="scene" id="s-final">
+  <div class="big">🎂</div>
+  <h1>Happy Birthday,<br><span class="nm"></span>! 💖</h1>
+  <p class="sub">Tum hamesha aise hi chamakti raho ✨</p>
+  <div class="pw" data-pic="final"></div>
+  <button class="btn" data-go="intro">Thanks to watching this, Hope u like it  🔁</button>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
