@@ -7,3 +7,10 @@ Birthday Surprise Website - kaise use karein
    Page par 🎶 button se bhi koi bhi gaana turant chuna ja sakta hai.
 5. Quotes aur letter: script.js ke upar QUOTES aur LETTER. Poetry: index.html mein.
 6. Live karne ke liye poora folder Netlify Drop ya GitHub Pages par upload karo.
+
+
+
+
+git add .
+git commit -m "Updated project"
+git push origin main

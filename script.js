@@ -49,7 +49,7 @@ const QUOTES = [
 const LETTER =
   "Dear " +
   NAME +
-  ",\n\nTumhari ek muskaan se din ban jaata hai, aur tumhari baaton se dil halka ho jaata hai. Tum jaisa insaan milna kisi gift se kam nahi.\n\nIs saal tumhe woh sab mile jo tumne chupke se dil mein maanga hai. Hamesha aise hi hasti raho, chamakti raho.\n\nHappy Birthday! 🎂💖";
+  ",\n\n Tumhari ek muskaan se din ban jaata hai, aur tumhari baaton se dil halka ho jaata hai. Tum jaisa insaan milna kisi gift se kam nahi.\n\nIs saal tumhe woh sab mile jo tumne chupke se dil mein maanga hai. Hamesha aise hi hasti raho, chamakti raho.\n\nHappy Birthday! 🎂💖";
 // ================================
 
 const $ = (s) => document.querySelector(s),
