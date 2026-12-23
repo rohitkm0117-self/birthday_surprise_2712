@@ -21,11 +21,11 @@ const GALLERY = [
   ["images/photo8.jpeg", "Woh pyaari muskaan"],
   ["images/photo13.jpeg", "Hamesha saath"],
   ["images/photo3.jpeg", "Pagal wali masti"],
-  ["images/photo7.jpeg", "Woh yaadgaar din"],
+  ["images/photo20.jpeg", "Woh yaadgaar din"],
   ["images/photo18.jpeg", "Sabse khoobsurat pal"],
   ["images/photo11.jpeg", "Chai aur baatein"],
   ["images/photo19.jpeg", "Tumhari hansi"],
-  ["images/photo15.jpeg", "Ek khaas shaam"],
+  ["images/photo5.jpeg", "Ek khaas shaam"],
   ["images/photo9.jpeg", "Jahan bhi tum"],
   ["images/photo4.jpeg", "Meri favourite photo"],
   ["images/photo17.jpeg", "Aur yaadein baaki hain"],
@@ -36,7 +36,7 @@ const PHOTOS = GALLERY.map((g, i) => [g[0], g[1], [-4, 3, -2, 4][i % 4]]);
 const POEM_PICS = {
   poem1: "images/photo8.jpeg",
   poem2: "images/photo11.jpeg",
-  final: "images/photo5.jpeg",
+  final: "images/photo15.jpeg",
 };
 const QUOTES = [
   // balloons ke love quotes
@@ -44,12 +44,12 @@ const QUOTES = [
   "Kuch log zindagi mein aate nahi, zindagi ban jaate hain.",
   "Teri ek muskaan par main saari duniya haar jaun.",
   "Chaand ko kya pata, tu usse zyada roshan hai.",
-  "Every day with you feels like a birthday.",
+  "Chaand sharmayega chandi raat me,\n yu na julfo ko apni svara kro..."
 ];
 const LETTER =
   "Dear " +
   NAME +
-  ",\n\n Tumhari ek muskaan se din ban jaata hai, aur tumhari baaton se dil halka ho jaata hai. Tum jaisa insaan milna kisi gift se kam nahi.\n\nIs saal tumhe woh sab mile jo tumne chupke se dil mein maanga hai. Hamesha aise hi hasti raho, chamakti raho.\n\nHappy Birthday! 🎂💖";
+  ",\n\n Tumhari ek muskaan se din ban jaata hai, aur tumhari baaton se dil halka ho jaata hai. Tum jaisa insaan milna kisi gift se kam nahi.\n\nBhagwan kare tumhari zindagi hamesha khushiyon,\nhasi aur naye sapno se bhari rahe. Har din ek nayi shuruat aur har pal ek yaadgar kahani bane.\nTumhari pyari muskaan kabhi kam na ho, aur jo bhi tum chaho,\nwoh bina kisi rukawat ke tumhe mile. Bohot saara pyaar aur best wishes—enjoy\nyour special day to the fullest!. Hamesha aise hi hasti raho, chamakti raho.\n\nHappy Birthday! 🎂💖";
 // ================================
 
 const $ = (s) => document.querySelector(s),
